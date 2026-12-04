@@ -16,7 +16,11 @@
 
 ![Distribution du score final et top départements prioritaires](images/distribution_scores_iris.png)
 
+> **Ce que ce graphique prouve :** Le scoring multi-critères par quartiles segmente nettement les **8 833 zones IRIS** entre zones peu alignées (score ≤ 5) et bassins à fort potentiel (score 8–9/9). **Conclusion :** **4 339 IRIS** ressortent prioritaires avec une forte concentration dans les **Bouches-du-Rhône (`13`, 783 IRIS)**, les **Alpes-Maritimes (`06`)** et le **Calvados (`14`)**, ce qui permet de cibler les études de terrain en priorité sur ces territoires.
+
 ![Comparaison du profil socio-démographique des IRIS prioritaires](images/profil_cible_action.png)
+
+> **Ce que ce graphique prouve :** Contrôle de cohérence métier entre les zones retenues par le score (vert) et la moyenne nationale (gris). **Conclusion :** Les IRIS prioritaires cumulent une part d'actifs 25–54 ans légèrement supérieure (**65,3 %** vs 64,0 %) et une part de diplômés Bac+2 nettement plus faible (**17,4 %** vs 54,2 %), confirmant que le score capture fidèlement le cœur de cible *discount* / classes moyennes de l'enseigne.
 <!-- PORTFOLIO-HIGHLIGHTS:END -->
 
 
