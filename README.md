@@ -1,5 +1,25 @@
 # Étude Géomarketing — Stratégie d'implantation de magasins Action
 
+<!-- PORTFOLIO-HIGHLIGHTS:START -->
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-INSEE%20IRIS-150458?logo=pandas&logoColor=white) ![SIG](https://img.shields.io/badge/G%C3%A9omarketing-Scoring%20Multi--Crit%C3%A8res-10B981)
+
+## Chiffres clés (Scoring INSEE à la maille IRIS)
+
+| Indicateur | Valeur mesurée |
+|---|---|
+| **Couverture géographique** | **8 833 zones IRIS** analysées sur **21 départements** |
+| **Zones prioritaires (Score 8–9 / 9)** | **4 339 IRIS** (**49,1 %**), dont **4 221 IRIS au score maximal 9/9** |
+| **1ᵉʳ département en potentiel** | **Bouches-du-Rhône (`13`)** avec **783 zones IRIS prioritaires** |
+| **Contraste socio-démographique clé** | Part diplômés Bac+2 et + : **17,4 %** dans les IRIS prioritaires vs **54,2 %** en moyenne globale *(cohérent avec le ciblage discount)* · Actifs 25–54 ans : **65,3 %** vs **64,0 %** |
+
+## Aperçu visuel (Distribution des scores & Profil cible)
+
+![Distribution du score final et top départements prioritaires](images/distribution_scores_iris.png)
+
+![Comparaison du profil socio-démographique des IRIS prioritaires](images/profil_cible_action.png)
+<!-- PORTFOLIO-HIGHLIGHTS:END -->
+
+
 Projet d'analyse géomarketing et SIG basé sur les données socio-démographiques **INSEE à la maille IRIS**, visant à prioriser les zones géographiques les plus adaptées à l'ouverture de points de vente de l'enseigne discount **Action**.
 
 ## Méthodologie de scoring
